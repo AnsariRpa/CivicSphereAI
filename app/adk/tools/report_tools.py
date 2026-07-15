@@ -3,10 +3,6 @@ from app.adk.tools.bigquery_tool import BigQueryTool
 
 
 def get_ward_report(ward_name: str) -> dict:
-    """
-    Retrieve civic data for a specific ward.
-    """
-
     tool = BigQueryTool()
 
     sql = f"""
@@ -15,10 +11,8 @@ def get_ward_report(ward_name: str) -> dict:
         waste_collected_tons,
         complaints,
         recycling_rate
-    FROM
-        `{WASTE_TABLE}`
-    WHERE
-        LOWER(ward_name) = LOWER('{ward_name}')
+    FROM `{WASTE_TABLE}`
+    WHERE LOWER(ward_name)=LOWER('{ward_name}')
     LIMIT 1
     """
 
