@@ -1,0 +1,6 @@
+ward_id,ward_name,date,waste_collected_tons,complaints,recycling_rate
+1,Downtown,2026-07-01,52,8,68
+2,Northside,2026-07-01,41,12,61
+3,West Park,2026-07-01,34,4,74
+4,Riverside,2026-07-01,58,15,57
+5,East Garden,2026-07-01,29,2,81
