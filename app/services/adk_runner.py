@@ -3,6 +3,14 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+import os
+
+from app.config.settings import settings
+
+os.environ["GOOGLE_GENAI_USE_VERTEXAI"] = "True"
+os.environ["GOOGLE_CLOUD_PROJECT"] = settings.PROJECT_ID
+os.environ["GOOGLE_CLOUD_LOCATION"] = settings.LOCATION
+
 import asyncio
 import uuid
 
